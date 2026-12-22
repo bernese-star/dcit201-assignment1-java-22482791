@@ -71,3 +71,17 @@ Declaring the balance private helps maintain data
 integrity and security.
 
 f)Yes, I leveraged on AI tools to help tackle  concepts that were quite challenging to implement.
+Class Hierarchy
+Vehicle to
+
+ Trotro to
+
+ Taxi to
+
+ IntercityBus then
+
+VipBus
+
+compiler error (java: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+overridden method is final)
+Explanation:The getRegistrationNumber() method cannot be overridden in Taxi because it is declared final in the Vehicle class. The final keyword prevents subclasses from replacing the method's implementation. This ensures that all vehicle subclasses use the inherited method for retrieving their registration numbers.
