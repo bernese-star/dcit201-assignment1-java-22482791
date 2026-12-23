@@ -4,11 +4,7 @@ Id:22482791
 
 b)https://github.com/bernese-star/dcit201-assignment1-java-22482791
 
-c) How to Run Question 1
-1. Open the project in IntelliJ IDEA.
-2. Navigate to the q1-encapsulation folder.
-3. Open WalletTest.java.
-4. Run the main() method.
+
 
 d)Program Output
 DEPOSIT TESTS
@@ -120,4 +116,106 @@ It contains common fields such as recipient and message, along with shared funct
 However, different notification types have different validation rules, costs, and channels while
  Schedulable interface defines a scheduling capability that only certain notification types support.Both SmsNotification and EmailNotification implement the interface because they support scheduling.
 PushNotification does not implement it because scheduling is not required for push notifications in this assignment.
+
+How to Run Each Question and Program Outputs
+Question 1: Encapsulation (Mobile Money Wallet)
+How to Run
+Open the project in IntelliJ IDEA.
+Navigate to the q1-encapsulation folder.
+Open WalletTest.java.
+Click the Run button beside the main() method.
+
+Program Output
+ DEPOSIT TESTS
+Valid deposit: true
+Invalid deposit: false
+
+ WITHDRAWAL TESTS 
+Wrong PIN: false
+Successful withdrawal: true
+Insufficient balance: false
+
+ TRANSFER TEST 
+Transfer successful: true
+
+ DAILY LIMIT TEST 
+Exceeds daily limit: false
+
+ PIN CHANGE TEST
+PIN changed: true
+Old PIN withdrawal: false
+New PIN withdrawal: true
+
+INVALID PHONE TEST 
+Invalid phone caught: Invalid phone number
+
+ FINAL WALLETS 
+Bernice Dwamena (024****567): GHS 4400.00
+Ama Mensah (055****543): GHS 1500.00
+Question 2: Inheritance (Transport Fares)
+How to Run
+Open the project in IntelliJ IDEA.
+Navigate to the q2-inheritance folder.
+Open VehicleTest.java.
+Click the Run button beside the main() method.
+
+
+Program Output
+Reg: GR-1234-24 | Capacity: 15 | Route: Madina - Circle
+Fare for 20 km: GHS 21.00
+
+Reg: GR-5678-24 | Capacity: 4 | A/C: true
+Fare for 20 km: GHS 48.00
+
+Reg: AS-1234-24 | Capacity: 50 | Company: STC
+Fare for 20 km: GHS 50.00
+
+Reg: AS-9876-24 | Capacity: 40 | Company: VIP Transport | Wi-Fi: true
+Fare for 20 km: GHS 90.00
+Question 3: Polymorphism (Staff Payroll)
+How to Run
+Open the project in IntelliJ IDEA.
+Navigate to the q3-polymorphism folder.
+Open PayrollTest.java.
+Click the Run button beside the main() method.
+
+Program Output
+ EMPLOYEE PAYROLL
+Staff ID: EMP001 | Name: Bernice Dwamena | Role: Salaried | Pay: GHS 4000.00
+Staff ID: EMP002 | Name: Ama Mensah | Role: Hourly | Pay: GHS 4375.00
+Staff ID: EMP003 | Name: Kwame Asante | Role: Commission | Pay: GHS 3300.00
+Staff ID: EMP004 | Name: Akosua Boateng | Role: Intern | Pay: GHS 1200.00
+
+Total Payroll: GHS 12875.00
+10% Bonus: GHS 400.00
+15% Bonus: GHS 600.00
+
+ EMPLOYEE DESCRIPTIONS
+Bernice Dwamena receives a fixed amount.
+Ama Mensah worked 170.0 hours.
+Kwame Asante made sales of GHS 10000.0
+Akosua Boateng receives a fixed amount.
+
+Question 4: Abstraction (Student Notification Service)
+How to Run
+Open the project in IntelliJ IDEA.
+Navigate to the q4-abstraction folder.
+Open NotificationTest.java.
+Click the Run button beside the main() method.
+
+Program Output
+ SENDING NOTIFICATIONS
+Channel: SMS | Recipient: 0241234567 | Message: Welcome to the University of G... | Cost: GHS 0.05
+Channel: Email | Recipient: bernice@ug.edu.gh | Message: Your examination timetable is... | Cost: GHS 0.00
+Channel: Push | Recipient: tok_12345678 | Message: You have a new notification. | Cost: GHS 0.00
+Failed to send notification: Invalid recipient
+Channel: SMS | Recipient: 0559876543 | Message: Dear students, the University ... | Cost: GHS 0.10
+
+Total Cost: GHS 0.15
+
+ SCHEDULING NOTIFICATIONS 
+SMS scheduled for 2026-12-25 10:00
+Email scheduled for 2026-12-25 10:00
+SMS scheduled for 2026-12-25 10:00
+
 
