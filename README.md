@@ -85,3 +85,27 @@ VipBus
 compiler error (java: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
 overridden method is final)
 Explanation:The getRegistrationNumber() method cannot be overridden in Taxi because it is declared final in the Vehicle class. The final keyword prevents subclasses from replacing the method's implementation. This ensures that all vehicle subclasses use the inherited method for retrieving their registration numbers.
+
+q3-polymorphism
+a)Compile-Time Polymorphism
+
+Compile-time polymorphism is demonstrated through method overloading in the Payroll class.
+
+The methods: calculateBonus(Employee e)
+calculateBonus(Employee e, double percent)
+They have the same name but different parameter lists.
+Java determines which method to execute based on the arguments supplied.
+
+b)Runtime Polymorphism
+
+Runtime polymorphism is demonstrated through method overriding in the employee subclasses.
+The methods:calculatePay()
+getRole()
+are overridden by subclasses where required.
+
+c)Why Each Employee Displays the Correct Role
+
+Although the employees are stored in an Employee[] array, each element refers to an object of a particular employee type.
+Java uses dynamic method dispatch to call the appropriate overridden getRole() method.
+Also,the toString() method calls getRole() and calculatePay() rather than directly accessing the salary field.
+This ensures that each employee displays the correct role and calculated pay.
