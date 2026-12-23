@@ -1,4 +1,7 @@
- public class VipBus extends IntercityBus {
+// Name: Bernice Dwamena
+// Student ID: 22482791
+// Question 2: Iheritance
+public class VipBus extends IntercityBus {
 
         private boolean hasWifi;
 

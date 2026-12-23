@@ -1,3 +1,6 @@
+// Name: Bernice Dwamena
+// Student ID: 22482791
+// Question 1: Encapsulation
 public class MoMoWallet {
    private String ownerName;
    private final String phoneNumber;

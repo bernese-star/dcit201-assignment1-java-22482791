@@ -1,3 +1,6 @@
+// Name: Bernice Dwamena
+// Student ID: 22482791
+// Question 1: Encapsulation
 void main() {
     MoMoWallet bernice = new MoMoWallet("Bernice Dwamena","0202080626", "1234");
 

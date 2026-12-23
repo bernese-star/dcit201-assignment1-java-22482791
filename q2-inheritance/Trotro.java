@@ -1,3 +1,6 @@
+// Name: Bernice Dwamena
+// Student ID: 22482791
+// Question 2: Iheritance
 public class Trotro extends Vehicle{ private String route;
 
     public Trotro(String registrationNumber,

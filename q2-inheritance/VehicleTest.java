@@ -1,3 +1,5 @@
+// Name: Bernice Dwamena Nkansah
+// Student ID: 22482791
 void main() {
 
             Vehicle[] vehicles = {
