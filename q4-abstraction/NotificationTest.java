@@ -46,4 +46,5 @@ public class NotificationTest {
 
         service.scheduleAll("2026-12-25 10:00");
     }
+
 }

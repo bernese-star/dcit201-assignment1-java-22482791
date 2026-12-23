@@ -74,6 +74,7 @@ f)Yes, I leveraged on AI tools to help tackle  concepts that were quite challeng
 Class Hierarchy
 Vehicle to
 
+ Q2
  Trotro to
 
  Taxi to
@@ -109,3 +110,14 @@ Although the employees are stored in an Employee[] array, each element refers to
 Java uses dynamic method dispatch to call the appropriate overridden getRole() method.
 Also,the toString() method calls getRole() and calculatePay() rather than directly accessing the salary field.
 This ensures that each employee displays the correct role and calculated pay.
+Q4
+a) Compile error message "java: Notification is abstract; cannot be instantiated"
+Java does not allow objects to be created directly from abstract classes.
+Instead, objects must be created from concrete subclasses that implement the required abstract methods.
+b)Why Notification is an abstract while Schedulable Is an Interface
+The Notification class is an abstract because it represents the general concept of a notification rather than a specific notification channel.
+It contains common fields such as recipient and message, along with shared functionality such as the send() method.
+However, different notification types have different validation rules, costs, and channels while
+ Schedulable interface defines a scheduling capability that only certain notification types support.Both SmsNotification and EmailNotification implement the interface because they support scheduling.
+PushNotification does not implement it because scheduling is not required for push notifications in this assignment.
+
